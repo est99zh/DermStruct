@@ -1,0 +1,48 @@
+# Raw data and local datasets
+data/
+datasets/
+external_data/
+
+# Model artifacts and generated arrays
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.npz
+*.pkl
+*.h5
+*.hdf5
+
+# Generated tabular results
+results/
+final_frozen_results_*/
+temporary_*/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+
+# Generated figures are ignored by default
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.bmp
+*.pdf
+*.svg
+
+# Keep README display assets
+!assets/
+!assets/*.png
+
+# Python/cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+
